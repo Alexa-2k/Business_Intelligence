@@ -81,7 +81,5 @@ A su vez, se cuantifican **$14.985,96** retenidos en **467 operaciones pendiente
 
 ```text
 ├── README.md                              # Documentación general del proyecto
-├── informe_insights.html                  # Reporte visual interactivo con gráficos y KPIs
-├── docs/
-│   └── Informe_Ejecutivo_TPI_BI.pdf       # Informe ejecutivo anexo (exportado desde Google Docs)
-└── src/                                   # Scripts, consultas o archivos de apoyo del proyecto
+├── index.html                             # Reporte visual interactivo con gráficos y KPIs
+├── docs/                                  # Archivos de apoyo del proyecto
