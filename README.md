@@ -12,6 +12,7 @@ Proyecto de **Business Intelligence** desarrollado para **Datawise Consulting** 
 - [Arquitectura y recursos del proyecto](#arquitectura-y-recursos-del-proyecto)
 - [Hallazgos principales](#hallazgos-principales)
 - [Recomendaciones estratégicas](#recomendaciones-estratégicas)
+- [Acceso a resumen online](#Pagina-web)
 - [Estructura del repositorio](#estructura-del-repositorio)
 - [Autoría](#autoría)
 
@@ -76,6 +77,13 @@ A su vez, se cuantifican **$14.985,96** retenidos en **467 operaciones pendiente
 5. **Fidelización de clientes recurrentes:** Aprovechar el **100% de recurrencia** y el LTV de **$269,11** con beneficios exclusivos o reposición programada.
 
 ---
+
+## Página web
+Se habilitó una página web con el resumen visual de este informe para que el cliente pueda consultar los indicadores, gráficos y hallazgos clave de forma rápida y accesible.
+
+[Resumen online](https://alexa-2k.github.io/Business_Intelligence/)
+
+
 
 ## Estructura del repositorio
 
